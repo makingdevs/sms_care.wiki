@@ -4,12 +4,26 @@ The software now is able to send some scheduled messages, first you should have 
 
 After the installation, you only have to follow the next steps:
 
-## 1. Enable the API response
+## 1. Enable SMS Delivery Report
 
-## 2. Schedule the polling of messages
+Go to _Settings > General_ and then mark it as active:
 
-This will cause a polling to check if the server has new messages to be sent, the schedule is totally manage by the app.
+![](http://sms-care.makingdevs.com.s3.amazonaws.com/step7.jpg)
 
-## 3. Enable the status of the responses
+### 1.1 Enable Auto Sync
 
-The app should be able to respond with the status of the scheduled messages, so this options should be active.
+SMS sync provides a way to synchronize with the server status, even tough, we think that is not sending correctly the response; anyway we are preventing this by activating the Auto Sync option, go to _Settings > Automation_ and enable it:
+
+![](http://sms-care.makingdevs.com.s3.amazonaws.com/step8.jpg)
+
+## 2. Enable Task Checking
+
+This will cause a polling to check if the server has new messages to be sent, the schedule is totally manage by the app. Go to _Settings > Task_ and make sure is enable:
+
+![](http://sms-care.makingdevs.com.s3.amazonaws.com/step9.jpg)
+
+### 2.1 Set the frequency
+
+Set a frequency for sending messages, we recommend every 12 hours.
+
+![](http://sms-care.makingdevs.com.s3.amazonaws.com/step10.jpg)
